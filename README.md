@@ -387,13 +387,7 @@ npx tsc --noEmit
 - [Prisma Documentation](https://www.prisma.io/docs)
 - [NextAuth.js Documentation](https://next-auth.js.org)
 
-## 🤝 مشارکت
 
-1. پروژه را Fork کنید
-2. یک Branch جدید ایجاد کنید (`git checkout -b feature/amazing-feature`)
-3. تغییرات را Commit کنید (`git commit -m 'Add amazing feature'`)
-4. Branch را Push کنید (`git push origin feature/amazing-feature`)
-5. Pull Request ایجاد کنید
 
 ## 📞 پشتیبانی
 
@@ -403,9 +397,7 @@ npx tsc --noEmit
 - **Email**: farhanmohammadi045@gmail.com
 - **Phone**: +98 921 986 1953
 
-## 🙏 تشکر
 
-از تمام افرادی که در توسعه این پروژه مشارکت داشته‌اند تشکر می‌کنیم.
 
 ---
 
